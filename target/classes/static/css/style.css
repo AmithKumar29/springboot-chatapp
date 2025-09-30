@@ -1,0 +1,21 @@
+.hidden {
+    display: none;
+}
+.join-container {
+    text-align: center;
+    padding: 50px;
+}
+.join-container input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.join-container button {
+    padding: 10px 20px;
+    background: #4a76a8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-left: 10px;
+    cursor: pointer;
+}
